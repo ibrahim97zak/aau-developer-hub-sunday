@@ -1,0 +1,60 @@
+
+<section id="workflow" aria-labelledby="workflow-title">
+  <h2 id="workflow-title">Workflow</h2>
+
+  <p>
+    Imagine your team is building a study website. You want to add
+    a new heading to the homepage without changing the shared main branch.
+  </p>
+
+  <figure class="workflow-figure">
+    <figcaption>From a local change to a merged contribution</figcaption>
+    <ol class="diagram">
+      <li>Work on a branch</li>
+      <li>Edit and commit</li>
+      <li>Push changes</li>
+      <li>Open a pull request</li>
+      <li>Review and merge</li>
+    </ol>
+  </figure>
+
+  <ol class="workflow-steps">
+    <li>
+      <strong>Create or switch to your branch:</strong>
+      Use <code>git switch -c add-heading</code>.
+    </li>
+    <li>
+      <strong>Edit and commit:</strong>
+      Add a heading to the HTML page, then use
+      <code>git add .</code> and
+      <code>git commit -m "Add homepage heading"</code>.
+    </li>
+    <li>
+      <strong>Push your branch:</strong>
+      Run <code>git push -u origin add-heading</code>.
+    </li>
+    <li>
+      <strong>Open a pull request:</strong>
+      Ask your teammates to review the proposed change.
+    </li>
+    <li>
+      <strong>Review and merge:</strong>
+      Address feedback, wait for approval, and merge into
+      <code>main</code>.
+    </li>
+  </ol>
+
+  <div class="review-example">
+    <h3>Responding to Reviewer Feedback</h3>
+    <p>
+      Suppose a reviewer says that your new heading needs a more
+      descriptive title. You can update the heading in the same
+      branch, commit the correction, and push it again.
+    </p>
+    <p>
+      The pull request updates automatically. The reviewer can
+      check the new version before approving it. You do not need
+      to create another pull request.
+    </p>
+  </div>
+</section>
