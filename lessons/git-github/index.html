@@ -1,183 +1,231 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Git &amp; GitHub for Beginners</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <a class="skip-link" href="#main-content">Skip to main content</a>
+<a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="site-header">
-    <div class="header-inner">
-      <p class="site-title">Git &amp; GitHub</p>
-      <nav aria-label="Lesson navigation">
-        <ul class="nav-list" role="list">
-          <li><a href="#introduction">Introduction</a></li>
-          <li><a href="#git-vs-github">Git vs GitHub</a></li>
-          <li><a href="#key-concepts">Key Concepts</a></li>
-          <li><a href="#workflow">Workflow</a></li>
-          <li><a href="#knowledge-check">Knowledge Check</a></li>
-          <li><a href="#resources">Resources</a></li>
-          <!-- From lessons/git-github/, go up two folders to the project root. -->
-          <li><a class="home-link" href="../../index.html">Home</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../../index.html">
+      <span class="brand-icon" aria-hidden="true">&lt;/&gt;</span>
+      AAU Developer Hub
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="../../index.html#lessons">Lessons</a>
+      <a href="../../index.html#contribute">How to contribute</a>
+    </nav>
+  </div>
+</header>
+<nav class="lesson-nav" aria-label="Lesson navigation">
+  <a href="#introduction">Introduction</a>
+  <a href="#key-concepts">Key Concepts</a>
+  <a href="#workflow">Workflow</a>
+  <a href="#knowledge-check">Knowledge Check</a>
+  <a href="#resources">Resources</a>
+</nav>
 
-  <main id="main-content" tabindex="-1">
-    <section class="intro" id="introduction" aria-labelledby="lesson-title">
-      <p class="eyebrow">Introduction</p>
-      <h1 id="lesson-title">Git &amp; GitHub for Beginners</h1>
-      <p>Imagine your class is building a website together. You have two blank files and a branch of your own. Git helps you save your work without changing the shared version. GitHub gives your team a place to review your work before it goes into the shared project.</p>
-    </section>
-
-    <section aria-labelledby="git-vs-github">
-      <h2 id="git-vs-github">Git vs GitHub</h2>
-      <table>
-  <tr>
-    <th>Git</th>
-    <th>GitHub</th>
-  </tr>
-
-  <tr>
-    <td>A version control tool.</td>
-    <td>An online service that hosts Git repositories.</td>
-  </tr>
-
-  <tr>
-    <td>Records project snapshots.</td>
-    <td>Lets your team share commits and review code.</td>
-  </tr>
-
-  <tr>
-    <td>You can make commits offline.</td>
-    <td>You go online to push commits.</td>
-  </tr>
-</table>
-      <p class="takeaway"><strong>Remember:</strong> Git tracks changes. GitHub helps people share and review them. You can use Git without GitHub.</p>
-    </section>
-
-    <section>
-    <h2>Key Concepts</h2>
-
-    <div class="concepts">
-
-        <div>
-            <h3>Repository</h3>
-            <p>The project files and their Git history.</p>
-        </div>
-
-        <div>
-            <h3>Commit</h3>
-            <p>A saved snapshot of your changes with a short message.</p>
-        </div>
-
-        <div>
-            <h3>Branch</h3>
-            <p>A separate line of work that allows you to work without changing the main branch.</p>
-        </div>
-
-        <div>
-            <h3>Pull Request</h3>
-            <p>A request to review and merge changes from one branch into another.</p>
-        </div>
-
-        <div>
-            <h3>Code Review</h3>
-            <p>A teammate checks your code and suggests improvements.</p>
-        </div>
-
-        <div>
-            <h3>Merge</h3>
-            <p>Combining changes from one branch into another.</p>
-        </div>
-
-    </div>
+<main id="main" tabindex="-1">
+<section class="intro" id="introduction" aria-labelledby="lesson-title">
+  <p class="eyebrow">Introduction</p>
+  <h1 id="lesson-title">Git &amp; GitHub for Beginners</h1>
+  <p>
+    Imagine your class is building a website together. Git helps you
+    track changes and save your work. GitHub gives your team a place
+    to share changes, review them, and collaborate before they become
+    part of the shared project.
+  </p>
 </section>
-    <section>
-    <h2>Workflow</h2>
 
-    <p>
-        Example: Your team is building a study website.
-        Each teammate works on a separate branch.
-        In this example, <code>git-lesson</code> is your branch
-        and <code>main</code> is the shared branch.
-    </p>
+<section aria-labelledby="git-vs-github-title">
+  <h2 id="git-vs-github-title">
 
-    <h3>Workflow Steps</h3>
+  <table class="comparison">
+    <caption>How Git and GitHub are different</caption>
+    <thead>
+      <tr><th scope="col">Git</th><th scope="col">GitHub</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>A version control tool.</td>
+        <td>An online service that hosts Git repositories.</td>
+      </tr>
+      <tr>
+        <td>Records project snapshots called commits.</td>
+        <td>Lets teams share work and review code.</td>
+      </tr>
+      <tr>
+        <td>You can commit changes offline.</td>
+        <td>You connect online to push commits.</td>
+      </tr>
+    </tbody>
+  </table>
 
+  <p class="takeaway">
+    <strong>Remember:</strong> Git tracks changes. GitHub helps people
+    share and review them. You can use Git without GitHub.
+  </p>
+</section>
+
+<section id="key-concepts" aria-labelledby="key-concepts-title">
+  <h2 id="key-concepts-title">Key Concepts</h2>
+
+  <dl class="concepts">
+    <div>
+      <dt>Repository</dt>
+      <dd>A project folder that contains files and their Git history.</dd>
+    </div>
+    <div>
+      <dt>Commit</dt>
+      <dd>A saved snapshot of changes with a descriptive message.</dd>
+    </div>
+    <div>
+      <dt>Branch</dt>
+      <dd>A separate line of work that keeps changes away from the main branch.</dd>
+    </div>
+    <div>
+      <dt>Pull Request</dt>
+      <dd>A request to review and merge changes from one branch into another.</dd>
+    </div>
+    <div>
+      <dt>Code Review</dt>
+      <dd>A teammate checks proposed changes and suggests improvements.</dd>
+    </div>
+    <div>
+      <dt>Merge</dt>
+      <dd>Combining approved changes into the target branch.</dd>
+    </div>
+  </dl>
+</section>
+
+<section id="workflow" aria-labelledby="workflow-title">
+  <h2 id="workflow-title">Workflow</h2>
+
+  <p>
+    Imagine your team is building a study website. You want to add
+    a new heading to the homepage without changing the shared main branch.
+  </p>
+
+  <figure class="workflow-figure">
+    <figcaption>From a local change to a merged contribution</figcaption>
     <ol class="diagram">
-        <li>Work on your branch</li>
-        <li>Edit and commit</li>
-        <li>Push and open a pull request</li>
-        <li>Review the changes</li>
-        <li>Merge into main</li>
+      <li>Work on a branch</li>
+      <li>Edit and commit</li>
+      <li>Push changes</li>
+      <li>Open a pull request</li>
+      <li>Review and merge</li>
     </ol>
+  </figure>
 
-    <h3>How it works</h3>
+  <ol class="workflow-steps">
+    <li>
+      <strong>Create or switch to your branch:</strong>
+      Use <code>git switch -c add-heading</code>.
+    </li>
+    <li>
+      <strong>Edit and commit:</strong>
+      Add a heading to the HTML page, then use
+      <code>git add .</code> and
+      <code>git commit -m "Add homepage heading"</code>.
+    </li>
+    <li>
+      <strong>Push your branch:</strong>
+      Run <code>git push -u origin add-heading</code>.
+    </li>
+    <li>
+      <strong>Open a pull request:</strong>
+      Ask your teammates to review the proposed change.
+    </li>
+    <li>
+      <strong>Review and merge:</strong>
+      Address feedback, wait for approval, and merge into
+      <code>main</code>.
+    </li>
+  </ol>
 
-    <ol class="workflow-steps">
-        <li>
-            <strong>Check your branch:</strong>
-            Run <code>git status</code> to check your current branch.
-        </li>
-
-        <li>
-            <strong>Edit and commit:</strong>
-            Edit your HTML and CSS files, then run
-            <code>git add</code> and <code>git commit</code>.
-        </li>
-
-        <li>
-            <strong>Push your changes:</strong>
-            Run <code>git push</code> to upload your branch to GitHub.
-        </li>
-
-        <li>
-            <strong>Review the changes:</strong>
-            Open a pull request and ask your teammates to review your work.
-        </li>
-
-        <li>
-            <strong>Merge:</strong>
-            After approval, merge your branch into <code>main</code>.
-        </li>
-    </ol>
+  <div class="review-example">
+    <h3>Responding to Reviewer Feedback</h3>
+    <p>
+      Suppose a reviewer says that your new heading needs a more
+      descriptive title. You can update the heading in the same
+      branch, commit the correction, and push it again.
+    </p>
+    <p>
+      The pull request updates automatically. The reviewer can
+      check the new version before approving it. You do not need
+      to create another pull request.
+    </p>
+  </div>
 </section>
 
-    <section aria-labelledby="knowledge-check">
-      <h2 id="knowledge-check">Knowledge Check</h2>
-      <p>Think of an answer first. Then click or tap a question, or reach it with Tab and press Enter or Space.</p>
-      <details class="question">
-        <summary>1. Can you make a Git commit without GitHub?</summary>
-        <p>Yes. A commit is saved in your local Git repository. You can push it to GitHub later if you want to share it.</p>
-      </details>
-      <details class="question">
-        <summary>2. Why build your page on a branch instead of directly on main?</summary>
-        <p>A branch keeps your work separate from the shared version while you edit, test, and ask for a review.</p>
-      </details>
-      <details class="question">
-        <summary>3. How is opening a pull request different from merging it?</summary>
-        <p>Opening a pull request asks the team to review the proposed changes. Merging brings those changes into the target branch.</p>
-      </details>
-    </section>
+<section aria-labelledby="knowledge-check">
+  <h2 id="knowledge-check">Knowledge Check</h2>
+  <p>
+    Think of an answer first. Then open a question to check your understanding.
+  </p>
 
-    <section aria-labelledby="resources">
-      <h2 id="resources">Resources</h2>
-      <ul class="resources">
-        <li><a href="https://webaim.org/techniques/keyboard/">WebAIM: Keyboard Accessibility</a><span>Check keyboard access and visible focus.</span></li>
-        <li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Accessibility/HTML">MDN: HTML Accessibility</a><span>Learn how semantic HTML makes pages easier to use.</span></li>
-        <li><a href="https://www.w3schools.com/css/">W3Schools: CSS Tutorial</a><span>Look up styles for borders, spacing, and layout.</span></li>
-        <li><a href="https://docs.github.com/en/get-started/using-github/github-flow">GitHub Docs: GitHub flow</a><span>Read more about branches, pull requests, and merging.</span></li>
-      </ul>
-    </section>
-  </main>
+  <details class="question">
+    <summary>1. Can you make a Git commit without GitHub?</summary>
+    <p>
+      Yes. A commit is saved in your local Git repository.
+      You can push it to GitHub later.
+    </p>
+  </details>
 
-  <footer class="site-footer">
-    <p>Git &amp; GitHub for Beginners</p>
-  </footer>
+  <details class="question">
+    <summary>2. Why use a branch instead of working directly on main?</summary>
+    <p>
+      A branch keeps your work separate from the shared version
+      while you edit, test, and request a review.
+    </p>
+  </details>
+
+  <details class="question">
+    <summary>3. What should you do when a reviewer requests a change?</summary>
+    <p>
+      Update your code on the same branch, commit the correction,
+      and push it so the pull request shows the updated changes.
+    </p>
+  </details>
+</section>
+
+<section aria-labelledby="resources">
+  <h2 id="resources">Resources</h2>
+  <ul class="resources">
+    <li>
+      <a href="https://webaim.org/techniques/keyboard/">
+        WebAIM: Keyboard Accessibility
+      </a>
+      <span>Learn about keyboard access and visible focus.</span>
+    </li>
+    <li>
+      <a href="https://docs.github.com/en/get-started/using-git/about-git">
+        GitHub Docs: About Git
+      </a>
+      <span>Understand Git and version control.</span>
+    </li>
+    <li>
+      <a href="https://docs.github.com/en/get-started/using-github/github-flow">
+        GitHub Docs: GitHub Flow
+      </a>
+      <span>Learn about branches, pull requests, and merging.</span>
+    </li>
+    <li>
+      <a href="https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests">
+        GitHub Docs: About Pull Requests
+      </a>
+      <span>Learn how to propose and review changes.</span>
+    </li>
+  </ul>
+</section>
+</main>
+
+<footer class="site-footer">
+  <p>Git &amp; GitHub for Beginners | AAU Developer Hub</p>
+</footer>
 </body>
 </html>
